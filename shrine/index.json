@@ -1,10 +1,39 @@
 {
   "site": "CHRIS OS",
-  "description": "149 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "154 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 147,
-  "planned": 149,
+  "count": 148,
+  "planned": 154,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/44",
+      "no": "150",
+      "slug": "150-miho-jinja",
+      "title": "美保神社",
+      "title_ja": "美保神社",
+      "kana": "みほじんじゃ",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市美保關町美保關",
+      "lat": "35.5622817",
+      "lng": "133.306437",
+      "enshrined": "三穗津姬命・事代主神",
+      "rank": "式內社・惠比壽總本宮・本殿重要文化財",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-19",
+      "hook": "早上七點，從港邊的停車場出發，先不進神社。",
+      "cover": "https://shrine-img.pages.dev/img/150-miho-jinja-01.webp",
+      "photos": 11,
+      "related": [
+        "63-izumo-oyashiro"
+      ],
+      "url": "shrine/150-miho-jinja.html",
+      "markdown": "shrine/150-miho-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/40",
       "no": "148",

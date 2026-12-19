@@ -32,10 +32,11 @@
 
 ## 神社寺廟散策地圖
 
-走過的日本神社寺廟，一座一篇（規劃 149 座，已發佈 147 篇）。不是旅遊攻略：每篇由信仰背景、空間分析、實際走法三者共同撐起，事實只採日文一次資料。
+走過的日本神社寺廟，一座一篇（規劃 154 座，已發佈 148 篇）。不是旅遊攻略：每篇由信仰背景、空間分析、實際走法三者共同撐起，事實只採日文一次資料。
 
 每篇的區塊錨點固定：`#lead`（導言）、`#origin`（創祀與祭神之認定）、`#geography`（立地）、`#architecture`（參道形制與空間效果）、`#community`（與地方的關係）、`#festival`（祭儀與授与品）、`#walk`（晨間散策路線）。其中 `#origin` 與 `#community` 的**標題每篇量身**，錨點不變。
 
+- [美保神社](https://chrisincite.github.io/shrine/150-miho-jinja.md)：早上七點，從港邊的停車場出發，先不進神社。（島根縣・松江市美保關町美保關）
 - [常樂寺〈別所溫泉〉](https://chrisincite.github.io/shrine/148-jorakuji-bessho.md)：三月十八日早上六點四十九分，別所溫泉的街上一個人也沒有。（長野縣・上田市別所溫泉）
 - [二見興玉神社](https://chrisincite.github.io/shrine/147-futami-okitama-jinja.md)：十月二十六日上午十一點零七分，我站在二見浦的護欄前。（三重縣・伊勢市二見町江）
 - [興福寺](https://chrisincite.github.io/shrine/146-kofukuji.md)：九月十日晚上七點十六分，我從近鐵奈良站的十三號乘車處旁邊走出來，（奈良縣・奈良市登大路町）
@@ -394,7 +395,7 @@
 - [筆記索引 JSON](https://chrisincite.github.io/notes/index.json)：機器可讀的完整清單
 - [超入門索引 JSON](https://chrisincite.github.io/guide/index.json)：教學文清單與章節
 - [散策索引 JSON](https://chrisincite.github.io/shrine/index.json)：已發佈的篇章與座標
-- [全 149 座名錄 JSON](https://chrisincite.github.io/shrine/registry.json)：含未發佈的規劃清單
+- [全 154 座名錄 JSON](https://chrisincite.github.io/shrine/registry.json)：含未發佈的規劃清單
 - [見學索引 JSON](https://chrisincite.github.io/kengaku/index.json)：已發佈的篇章與座標
 - [全 152 座名錄 JSON](https://chrisincite.github.io/kengaku/registry.json)：含未發佈的規劃清單
 - [溫泉索引 JSON](https://chrisincite.github.io/onsen/index.json)：已發佈的篇章與座標

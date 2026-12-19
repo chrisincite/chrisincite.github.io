@@ -1,6 +1,6 @@
 {
   "note": "全部座數的名稱／所在地索引，由私有 repo 的 地點清單.csv 產出（scripts/make_registry.py）。build.py 讀它解析 [[ ]] 互連（連到還沒寫的篇時顯示名字但不給連結），日後的全國分佈圖也用它。A1／A2 兩座資料館翻拍屬附錄、不寫成文章，不列入。座標逐篇撰稿時補齊；lat/lng 是查日文一次資料得到的官方所在地，不是照片 EXIF 的拍攝點。",
-  "count": 149,
+  "count": 154,
   "places": [
     {
       "no": "01",
@@ -2216,6 +2216,73 @@
       "visited": "2024-02",
       "lat": 35.657479,
       "lng": 139.7482928
+    },
+    {
+      "no": "150",
+      "slug": "150-miho-jinja",
+      "title": "美保神社",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市美保關町美保關",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12",
+      "lat": 35.5622817,
+      "lng": 133.306437
+    },
+    {
+      "no": "151",
+      "slug": "151-kumano-taisha",
+      "title": "熊野大社",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市八雲町熊野",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12"
+    },
+    {
+      "no": "152",
+      "slug": "152-yaegaki-jinja",
+      "title": "八重垣神社",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市佐草町",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12"
+    },
+    {
+      "no": "153",
+      "slug": "153-kamosu-jinja",
+      "title": "神魂神社",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市大庭町",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12"
+    },
+    {
+      "no": "154",
+      "slug": "154-rokusho-jinja",
+      "title": "六所神社",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市大草町",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12"
     }
   ]
 }
