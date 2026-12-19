@@ -1,10 +1,42 @@
 {
   "site": "CHRIS OS",
-  "description": "155 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "156 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 153,
-  "planned": 155,
+  "count": 154,
+  "planned": 156,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/4a",
+      "no": "156",
+      "slug": "156-suga-jinja",
+      "title": "須我神社",
+      "title_ja": "須我神社",
+      "kana": "すがじんじゃ",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "雲南市大東町須賀",
+      "lat": "35.354209",
+      "lng": "133.03157",
+      "enshrined": "須佐之男命・奇稻田比賣命・清之湯山主三名狹漏彥八島野命（合殿：武御名方命）",
+      "rank": "舊縣社・出雲國神佛靈場第十六番",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-19",
+      "hook": "須賀是雲南市山裡的一處小聚落，須賀川沿著谷底往北流，縣道旁一座石鳥居，石段上去就是須我神社。",
+      "cover": "https://shrine-img.pages.dev/img/156-suga-jinja-01.webp",
+      "photos": 11,
+      "related": [
+        "152-yaegaki-jinja",
+        "151-kumano-taisha",
+        "153-kamosu-jinja",
+        "63-izumo-oyashiro"
+      ],
+      "url": "shrine/156-suga-jinja.html",
+      "markdown": "shrine/156-suga-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/49",
       "no": "155",
