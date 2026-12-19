@@ -1,10 +1,43 @@
 {
   "site": "CHRIS OS",
-  "description": "154 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "155 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 152,
-  "planned": 154,
+  "count": 153,
+  "planned": 155,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/49",
+      "no": "155",
+      "slug": "155-manai-jinja",
+      "title": "眞名井神社",
+      "title_ja": "眞名井神社",
+      "kana": "まないじんじゃ",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市山代町",
+      "lat": "35.432571",
+      "lng": "133.0975836",
+      "enshrined": "伊弉諾尊・天津彥根命",
+      "rank": "意宇六社之一",
+      "trip": "T12",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-19",
+      "hook": "從八雲立つ風土記の丘（やくもたつふどきのおか，縣立的古代出雲史蹟園區）的停車場往東走，水田之間有一條筆直的路往北伸，盡頭頂著一座",
+      "cover": "https://shrine-img.pages.dev/img/155-manai-jinja-01.webp",
+      "photos": 8,
+      "related": [
+        "154-rokusho-jinja",
+        "153-kamosu-jinja",
+        "151-kumano-taisha",
+        "152-yaegaki-jinja",
+        "63-izumo-oyashiro"
+      ],
+      "url": "shrine/155-manai-jinja.html",
+      "markdown": "shrine/155-manai-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/48",
       "no": "154",
