@@ -40,9 +40,9 @@
 - [眞名井神社](https://chrisincite.github.io/shrine/155-manai-jinja.md)：從八雲立つ風土記の丘（やくもたつふどきのおか，縣立的古代出雲史蹟園區）的停車場往東走，水田之間有一條筆直的路往北伸，盡頭頂著一座（島根縣・松江市山代町）
 - [六所神社](https://chrisincite.github.io/shrine/154-rokusho-jinja.md)：從八雲立つ風土記の丘（やくもたつふどきのおか，縣立的古代出雲史蹟園區）的停車場出發，往東走進意宇平野（おうへいや）。（島根縣・松江市大草町）
 - [神魂神社](https://chrisincite.github.io/shrine/153-kamosu-jinja.md)：路線從停車場往平野走，不先上石階。（島根縣・松江市大庭町）
-- [八重垣神社](https://chrisincite.github.io/shrine/152-yaegaki-jinja.md)：早上七點半，從佐草町的停車場出發，先進神社，繞過拜殿，走進殿後的樹林。（島根縣・松江市佐草町）
-- [熊野大社](https://chrisincite.github.io/shrine/151-kumano-taisha.md)：早上七點多，車停在熊野大社的大駐車場。（島根縣・松江市八雲町熊野）
-- [美保神社](https://chrisincite.github.io/shrine/150-miho-jinja.md)：早上七點，從港邊的停車場出發，先不進神社。（島根縣・松江市美保關町美保關）
+- [八重垣神社](https://chrisincite.github.io/shrine/152-yaegaki-jinja.md)：從佐草町的停車場出發，先進神社，繞過拜殿，走進殿後的樹林。（島根縣・松江市佐草町）
+- [熊野大社](https://chrisincite.github.io/shrine/151-kumano-taisha.md)：車停在熊野大社的大駐車場。（島根縣・松江市八雲町熊野）
+- [美保神社](https://chrisincite.github.io/shrine/150-miho-jinja.md)：從港邊的停車場出發，先不進神社。（島根縣・松江市美保關町美保關）
 - [常樂寺〈別所溫泉〉](https://chrisincite.github.io/shrine/148-jorakuji-bessho.md)：三月十八日早上六點四十九分，別所溫泉的街上一個人也沒有。（長野縣・上田市別所溫泉）
 - [二見興玉神社](https://chrisincite.github.io/shrine/147-futami-okitama-jinja.md)：十月二十六日上午十一點零七分，我站在二見浦的護欄前。（三重縣・伊勢市二見町江）
 - [興福寺](https://chrisincite.github.io/shrine/146-kofukuji.md)：九月十日晚上七點十六分，我從近鐵奈良站的十三號乘車處旁邊走出來，（奈良縣・奈良市登大路町）
@@ -69,14 +69,14 @@
 - [武藏野坐令和神社](https://chrisincite.github.io/shrine/134-musashino-za-reiwa-jinja.md)：東所澤驛到這裡六百公尺，人行道上埋著二十八個鐵蓋，每一個上面印著一部動畫或漫畫。（埼玉縣・所澤市東所澤和田）
 - [川越冰川神社](https://chrisincite.github.io/shrine/132-kawagoe-hikawa-jinja.md)：從本川越驛沿縣道二二九號往北一公里到札之辻，江戶初年的川越城下就是從這個路口分出去的。（埼玉縣・川越市宮下町）
 - [蓮馨寺](https://chrisincite.github.io/shrine/125-renkeiji.md)：早上八點零六分，中央通り（ちゅうおうどおり，Chūō-dōri，川越市街南北向的主街）的人行道上（埼玉縣・川越市連雀町）
-- [鹽竈神社](https://chrisincite.github.io/shrine/124-shiogama-jinja.md)：早上七點從本鹽釜驛出來，往西走十分鐘就到山腳。（宮城縣・鹽竈市一森山）
-- [那須溫泉神社](https://chrisincite.github.io/shrine/115-nasu-yuzen-jinja.md)：早上七點從湯本走出旅館，第一件要確認的事是風從哪邊吹。（栃木縣・那須郡那須町湯本）
+- [鹽竈神社](https://chrisincite.github.io/shrine/124-shiogama-jinja.md)：從本鹽釜驛出來，往西走十分鐘就到山腳。（宮城縣・鹽竈市一森山）
+- [那須溫泉神社](https://chrisincite.github.io/shrine/115-nasu-yuzen-jinja.md)：從湯本走出旅館，第一件要確認的事是風從哪邊吹。（栃木縣・那須郡那須町湯本）
 - [會津さざえ堂（舊正宗寺三匝堂）](https://chrisincite.github.io/shrine/114-aizu-sazaedo.md)：下午兩點二十分，飯盛山下。（福島縣・會津若松市一箕町）
 - [上杉神社](https://chrisincite.github.io/shrine/113-uesugi-jinja.md)：十一點四十分，大町二丁目一間酒藏的磚牆邊立著一只半人高的陶甕。（山形縣・米澤市丸の内）
 - [熱田神宮](https://chrisincite.github.io/shrine/131-atsuta-jingu.md)：從名鐵神宮前驛下車，第一件事不是走進神宮，是爬一座陸橋。（愛知縣・名古屋市熱田區神宮一丁目）
-- [富士山本宮淺間大社](https://chrisincite.github.io/shrine/110-fujisan-hongu-sengen-taisha.md)：早上七點從富士宮驛出來，往北走，第一件看得見的東西不是神社，是一條川。（靜岡縣・富士宮市宮町）
+- [富士山本宮淺間大社](https://chrisincite.github.io/shrine/110-fujisan-hongu-sengen-taisha.md)：從富士宮驛出來，往北走，第一件看得見的東西不是神社，是一條川。（靜岡縣・富士宮市宮町）
 - [日枝神社（修善寺）](https://chrisincite.github.io/shrine/109-hie-jinja-shuzenji.md)：從溫泉街的縣道上抬頭，石造的鳥居就立在路邊，（靜岡縣・伊豆市修善寺）
-- [修禪寺](https://chrisincite.github.io/shrine/108-shuzenji.md)：七點從修善寺車站出發，不搭那班七分鐘的巴士。（靜岡縣・伊豆市修善寺）
+- [修禪寺](https://chrisincite.github.io/shrine/108-shuzenji.md)：從修善寺車站出發，不搭那班七分鐘的巴士。（靜岡縣・伊豆市修善寺）
 - [岩木山神社](https://chrisincite.github.io/shrine/139-iwakiyama-jinja.md)：從縣道三號上的鳥居走進去，路是直的，正對著岩木山。（青森縣・弘前市百澤寺澤）
 - [秋保神社](https://chrisincite.github.io/shrine/130-akiu-jinja.md)：名取川在這一段切得很深。（宮城縣・仙台市太白區秋保町長袋字清水久保北）
 - [遠野鄉八幡宮](https://chrisincite.github.io/shrine/129-tono-go-hachimangu.md)：從遠野驛往東北走兩公里多，路穿過市街、越過一條小河，接上國道三四〇號，兩側慢慢換成水田與零星的農舍。（岩手縣・遠野市松崎町白岩）
@@ -97,7 +97,7 @@
 - [醫王山一畑寺](https://chrisincite.github.io/shrine/43-ichibataji.md)：早上從一畑口驛出發。（島根縣・出雲市小境町）
 - [橿原神宮](https://chrisincite.github.io/shrine/101-kashihara-jingu.md)：從近鐵橿原神宮前驛出來往西北走一公里，先碰到的不是神宮，是一片水。（奈良縣・橿原市久米町）
 - [敢國神社](https://chrisincite.github.io/shrine/100-aekuni-jinja.md)：名阪國道的伊賀一之宮交流道下來，路邊就是那座朱紅色的大鳥居。（三重縣・伊賀市一之宮）
-- [伊賀菅原神社](https://chrisincite.github.io/shrine/99-iga-sugawara-jinja.md)：早上六點五十，城下町最東邊的那條街上沒有人。（三重縣・伊賀市上野東町）
+- [伊賀菅原神社](https://chrisincite.github.io/shrine/99-iga-sugawara-jinja.md)：城下町最東邊的那條街上沒有人。（三重縣・伊賀市上野東町）
 - [玉津島神社](https://chrisincite.github.io/shrine/95-tamatsushima-jinja.md)：和歌浦的巴士站不叫神社的名字，叫「不老橋」。（和歌山縣・和歌山市和歌浦中）
 - [靈山寺](https://chrisincite.github.io/shrine/93-ryozenji.md)：從 JR 板東驛出來，走八百公尺會碰到一條路，Google 給它的名字是「舊撫養街道」。（德島縣・鳴門市大麻町板東）
 - [土佐神社](https://chrisincite.github.io/shrine/91-tosa-jinja.md)：JR 土佐一宮驛的站名唸「とさいっく」（Tosa-ikku），不唸「いちのみや」。（高知縣・高知市一宮しなね）
@@ -119,7 +119,7 @@
 - [延曆寺](https://chrisincite.github.io/shrine/39-enryakuji.md)：下午在雨裡上山，第一件看到的東西是一塊立體地圖：整座比叡山被做成綠色的山脈，（滋賀縣・大津市坂本本町）
 - [近江神宮](https://chrisincite.github.io/shrine/38-omi-jingu.md)：早上從京阪的近江神宮前驛出來，往西走兩分鐘就到了第一站。（滋賀縣・大津市神宮町）
 - [南禪寺](https://chrisincite.github.io/shrine/37-nanzenji.md)：從地下鐵蹴上驛出來，先鑽一個洞。（京都府・京都市左京區南禪寺福地町）
-- [金剛峯寺](https://chrisincite.github.io/shrine/36-kongobuji.md)：早上從壇上伽藍出發，往東走三點四公里，路就走完了。（和歌山縣・伊都郡高野町高野山）
+- [金剛峯寺](https://chrisincite.github.io/shrine/36-kongobuji.md)：從壇上伽藍出發，往東走三點四公里，路就走完了。（和歌山縣・伊都郡高野町高野山）
 - [熊野本宮大社](https://chrisincite.github.io/shrine/35-kumano-hongu-taisha.md)：從本宮大社前的巴士站走進參道，海拔六十一公尺。（和歌山縣・田邊市本宮町本宮）
 - [熊野速玉大社](https://chrisincite.github.io/shrine/34-kumano-hayatama-taisha.md)：從新宮驛出發往北，海拔八公尺；一路到熊野速玉大社，海拔十五公尺。（和歌山縣・新宮市新宮）
 - [熊野那智大社](https://chrisincite.github.io/shrine/33-kumano-nachi-taisha.md)：從大門坂的停車場出發，海拔九十公尺。（和歌山縣・東牟婁郡那智勝浦町那智山）
@@ -162,7 +162,7 @@
 - [馬場都々古別神社](https://chrisincite.github.io/shrine/133-tsutsukowake-jinja-baba.md)：磐城棚倉驛出來，半小時之內會走過三座寺、兩座神社和一整排城下町的街屋。（福島縣・東白川郡棚倉町棚倉字馬場）
 - [石上神宮](https://chrisincite.github.io/shrine/84-isonokami-jingu.md)：天理驛下車，往山那一側走，穿過一條拱廊商店街，再穿過天理教教會本部（奈良縣・天理市布留町）
 - [伏見稻荷大社](https://chrisincite.github.io/shrine/82-fushimi-inari-taisha.md)：從 JR 稻荷驛下車，馬路對面就是表參道。（京都府・京都市伏見區深草藪之內町）
-- [藤森神社](https://chrisincite.github.io/shrine/83-fujinomori-jinja.md)：早上從藤森神社的南參道進去，出來的時候會在伏見稻荷。（京都府・京都市伏見區深草鳥居崎町）
+- [藤森神社](https://chrisincite.github.io/shrine/83-fujinomori-jinja.md)：從藤森神社的南參道進去，出來的時候會在伏見稻荷。（京都府・京都市伏見區深草鳥居崎町）
 - [金峯山寺](https://chrisincite.github.io/shrine/26-kinpusenji.md)：從近鐵吉野驛出來，路是往上的。（奈良縣・吉野郡吉野町吉野山）
 - [吉野神宮](https://chrisincite.github.io/shrine/25-yoshino-jingu.md)：（奈良縣・吉野郡吉野町吉野山）
 - [大神神社](https://chrisincite.github.io/shrine/24-omiwa-jinja.md)：（奈良縣・櫻井市三輪）
@@ -174,7 +174,7 @@
 - [崇福寺](https://chrisincite.github.io/shrine/23-sofukuji.md)：五月一日早上十點二十五分，長崎的路面電車開到底，終點站的名字就叫崇福寺。（長崎縣・長崎市鍛冶屋町）
 - [武雄神社](https://chrisincite.github.io/shrine/76-takeo-jinja.md)：到武雄神社的時候是四月底的傍晚將近五點，太陽正掛在拜殿的屋脊上，（佐賀縣・武雄市武雄町）
 - [宇佐神宮](https://chrisincite.github.io/shrine/75-usa-jingu.md)：四月下旬的下午一點多，太陽正硬。（大分縣・宇佐市南宇佐）
-- [櫛田神社（博多）](https://chrisincite.github.io/shrine/73-hakata-kushida-jinja.md)：七點四十五分走到門口時，這座神社已經開了將近四個小時。（福岡縣・福岡市博多區上川端町）
+- [櫛田神社（博多）](https://chrisincite.github.io/shrine/73-hakata-kushida-jinja.md)：這座神社的境內四點就開門，（福岡縣・福岡市博多區上川端町）
 - [宗像大社（邊津宮）](https://chrisincite.github.io/shrine/72-munakata-taisha.md)：宗像大社這個名字不指一座神社。（福岡縣・宗像市田島）
 - [寶滿宮竈門神社](https://chrisincite.github.io/shrine/74-homangu-kamado-jinja.md)：石楠花開在拜殿左側，粉色的一大叢壓著地面，白色的另一叢開在境內社的階梯旁。（福岡縣・太宰府市內山）
 - [木上加茂神社](https://chrisincite.github.io/shrine/22-kinoe-kamo-jinja.md)：錦町的木上，是球磨盆地南緣一片緩坡上的聚落。（熊本縣・球磨郡錦町木上西）
@@ -186,7 +186,7 @@
 - [太宰府天滿宮](https://chrisincite.github.io/shrine/11-dazaifu-tenmangu.md)：那天御本殿前面立著的不是御本殿，是一座屋頂上長滿植物的建築——曲面的黑色屋頂（福岡縣・太宰府市宰府）
 - [宮地嶽神社](https://chrisincite.github.io/shrine/10-miyajidake-jinja.md)：四月的午後，下著雨。（福岡縣・福津市宮司元町）
 - [青島神社](https://chrisincite.github.io/shrine/18-aoshima-jinja.md)：從青島車站走出來，一條筆直的參道往海邊去，八百公尺，車子開不進來。（宮崎縣・宮崎市青島）
-- [高千穗神社](https://chrisincite.github.io/shrine/17-takachiho-jinja.md)：三田井是高千穗町的中心，一條街兩排店，早上還沒開門。（宮崎縣・西臼杵郡高千穗町三田井）
+- [高千穗神社](https://chrisincite.github.io/shrine/17-takachiho-jinja.md)：三田井是高千穗町的中心，一條街兩排店。（宮崎縣・西臼杵郡高千穗町三田井）
 - [阿蘇神社](https://chrisincite.github.io/shrine/14-aso-jinja.md)：樓門（兩層而只有下層通行的門）是二〇二三年十二月才重新站起來的。（熊本縣・阿蘇市一の宮町宮地）
 - [天岩戶神社](https://chrisincite.github.io/shrine/16-amanoiwato-jinja.md)：岩戶是高千穗町北邊的一個地區，小學、農協、郵局、超市沿著一條縣道排成一列，（宮崎縣・西臼杵郡高千穗町岩戶）
 - [上色見熊野座神社](https://chrisincite.github.io/shrine/15-kamishikimi-kumanoimasu-jinja.md)：早上出門，從一所廢校開始走。（熊本縣・阿蘇郡高森町上色見）
