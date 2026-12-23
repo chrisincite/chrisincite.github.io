@@ -1,10 +1,70 @@
 {
   "site": "CHRIS OS",
-  "description": "158 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "160 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 156,
-  "planned": 158,
+  "count": 158,
+  "planned": 160,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/4e",
+      "no": "160",
+      "slug": "160-achi-jinja",
+      "title": "阿智神社",
+      "title_ja": "阿智神社",
+      "kana": "あちじんじゃ",
+      "type": "神社",
+      "prefecture": "岡山縣",
+      "city": "倉敷市本町",
+      "lat": "34.59748",
+      "lng": "133.77348",
+      "enshrined": "宗像三女神（多紀理毘賣命・多岐都比賣命・市寸嶋比賣命）；相殿神十九柱",
+      "rank": "倉敷美觀地區一帶的鎮守・本殿為倉敷市指定文化財",
+      "trip": "T12",
+      "series": [
+        "S5"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-23",
+      "hook": "倉敷美觀地區的白壁與瓦頂之間，北邊突起一座小山，叫鶴形山。",
+      "cover": "https://shrine-img.pages.dev/img/160-achi-jinja-01.webp",
+      "photos": 11,
+      "related": [
+        "159-kamo-jinja-murotsu",
+        "86-kibitsu-jinja"
+      ],
+      "url": "shrine/160-achi-jinja.html",
+      "markdown": "shrine/160-achi-jinja.md"
+    },
+    {
+      "short": "https://os.housearch.net/s/4d",
+      "no": "159",
+      "slug": "159-kamo-jinja-murotsu",
+      "title": "賀茂神社〈室津〉",
+      "title_ja": "賀茂神社（室明神）",
+      "kana": "かもじんじゃ",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "たつの市御津町室津",
+      "lat": "34.76589",
+      "lng": "134.50286",
+      "enshrined": "賀茂別雷命（配祀：建速須佐之男命・菅原道真命）",
+      "rank": "舊縣社・本殿等八棟為國指定重要文化財",
+      "trip": "T12",
+      "series": [
+        "S5"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-23",
+      "hook": "室津是播磨灘邊一個三面環山的小港，港灣像一隻手掌往內收。",
+      "cover": "https://shrine-img.pages.dev/img/159-kamo-jinja-murotsu-01.webp",
+      "photos": 11,
+      "related": [
+        "42-osake-jinja",
+        "160-achi-jinja"
+      ],
+      "url": "shrine/159-kamo-jinja-murotsu.html",
+      "markdown": "shrine/159-kamo-jinja-murotsu.md"
+    },
     {
       "short": "https://os.housearch.net/s/4c",
       "no": "158",
