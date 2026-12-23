@@ -1,10 +1,68 @@
 {
   "site": "CHRIS OS",
-  "description": "156 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "158 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 154,
-  "planned": 156,
+  "count": 156,
+  "planned": 158,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/4c",
+      "no": "158",
+      "slug": "158-izushi-jinja",
+      "title": "出石神社",
+      "title_ja": "出石神社",
+      "kana": "いずしじんじゃ",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "豐岡市出石町宮內",
+      "lat": "35.48176",
+      "lng": "134.87028",
+      "enshrined": "伊豆志八前大神・天日槍命",
+      "rank": "式內社（名神大社）・但馬國一宮・舊國幣中社",
+      "trip": "T12",
+      "series": [
+        "S1"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-23",
+      "hook": "出石城下町往北兩公里多，田地與聚落之間一片林子，是但馬國一宮出石神社。",
+      "cover": "https://shrine-img.pages.dev/img/158-izushi-jinja-01.webp",
+      "photos": 11,
+      "related": [
+        "157-iwa-jinja"
+      ],
+      "url": "shrine/158-izushi-jinja.html",
+      "markdown": "shrine/158-izushi-jinja.md"
+    },
+    {
+      "short": "https://os.housearch.net/s/4b",
+      "no": "157",
+      "slug": "157-iwa-jinja",
+      "title": "伊和神社",
+      "title_ja": "伊和神社",
+      "kana": "いわじんじゃ",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "宍粟市一宮町須行名",
+      "lat": "35.08775",
+      "lng": "134.58643",
+      "enshrined": "大己貴神（配祀：少彥名神・下照姬神）",
+      "rank": "式內社（名神大社）・播磨國一宮・舊國幣中社",
+      "trip": "T12",
+      "series": [
+        "S8"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-23",
+      "hook": "國道 29 號從姬路往北，沿揖保川一路爬進山裡，到了宍粟市一宮町，路邊一片杉林，林子裡就是播磨國一宮伊和神社。",
+      "cover": "https://shrine-img.pages.dev/img/157-iwa-jinja-01.webp",
+      "photos": 10,
+      "related": [
+        "158-izushi-jinja"
+      ],
+      "url": "shrine/157-iwa-jinja.html",
+      "markdown": "shrine/157-iwa-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/4a",
       "no": "156",
