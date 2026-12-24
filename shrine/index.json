@@ -1,10 +1,44 @@
 {
   "site": "CHRIS OS",
-  "description": "163 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "164 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 161,
-  "planned": 163,
+  "count": 162,
+  "planned": 164,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/4i",
+      "no": "164",
+      "slug": "164-iya-jinja",
+      "title": "揖夜神社",
+      "title_ja": "揖夜神社",
+      "kana": "いやじんじゃ",
+      "type": "神社",
+      "prefecture": "島根縣",
+      "city": "松江市東出雲町揖屋",
+      "lat": "35.4307239",
+      "lng": "133.1539914",
+      "enshrined": "伊弉冉命・大己貴命・少彥名命・事代主命",
+      "rank": "式內社・舊縣社・意宇六社之一",
+      "trip": "T6",
+      "series": [
+        "S3"
+      ],
+      "visited": "2026-02",
+      "published": "2026-12-24",
+      "hook": "《古事記》說，人世與死者國度之間有一道坡，那道坡在出雲。",
+      "cover": "https://shrine-img.pages.dev/img/164-iya-jinja-01.webp",
+      "photos": 10,
+      "related": [
+        "151-kumano-taisha",
+        "152-yaegaki-jinja",
+        "153-kamosu-jinja",
+        "154-rokusho-jinja",
+        "155-manai-jinja",
+        "150-miho-jinja"
+      ],
+      "url": "shrine/164-iya-jinja.html",
+      "markdown": "shrine/164-iya-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/4h",
       "no": "163",
@@ -369,7 +403,7 @@
       "published": "2026-12-19",
       "hook": "從佐草町的停車場出發，先進神社，繞過拜殿，走進殿後的樹林。",
       "cover": "https://shrine-img.pages.dev/img/152-yaegaki-jinja-01.webp",
-      "photos": 11,
+      "photos": 14,
       "related": [
         "150-miho-jinja",
         "63-izumo-oyashiro",
