@@ -1,10 +1,103 @@
 {
   "site": "CHRIS OS",
-  "description": "160 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
+  "description": "163 座走過的日本神社寺廟，把神話、地形與腳程放在一起重讀一次。",
   "canonical_base": "https://chrisincite.github.io",
-  "count": 158,
-  "planned": 160,
+  "count": 161,
+  "planned": 163,
   "shrines": [
+    {
+      "short": "https://os.housearch.net/s/4h",
+      "no": "163",
+      "slug": "163-itatehyozu-jinja",
+      "title": "射楯兵主神社",
+      "title_ja": "射楯兵主神社",
+      "kana": "いたてひょうずじんじゃ",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "姬路市總社本町",
+      "lat": "34.8337671",
+      "lng": "134.6969291",
+      "enshrined": "射楯大神（五十猛命）・兵主大神（大己貴命）；合祀 播磨國大小明神一百七十四座",
+      "rank": "播磨國總社・延喜式內社",
+      "trip": "T12",
+      "series": [
+        "S7"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-24",
+      "hook": "姬路城東南邊，國道與商店街之間，立著一座三層高的朱漆樓門（ろうもん，二層以上的大門）。",
+      "cover": "https://shrine-img.pages.dev/img/163-itatehyozu-jinja-01.webp",
+      "photos": 10,
+      "related": [
+        "157-iwa-jinja",
+        "162-ako-oishi-jinja",
+        "159-kamo-jinja-murotsu"
+      ],
+      "url": "shrine/163-itatehyozu-jinja.html",
+      "markdown": "shrine/163-itatehyozu-jinja.md"
+    },
+    {
+      "short": "https://os.housearch.net/s/4g",
+      "no": "162",
+      "slug": "162-ako-oishi-jinja",
+      "title": "赤穗大石神社",
+      "title_ja": "赤穂大石神社",
+      "kana": "あこうおおいしじんじゃ",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "赤穗市上假屋",
+      "lat": "34.7493977",
+      "lng": "134.3886555",
+      "enshrined": "大石內藏助良雄以下四十七義士命・萱野三平命；合祀 淺野家三代・森家遠祖",
+      "rank": "舊縣社・別表神社・赤穗城三之丸內",
+      "trip": "T12",
+      "series": [
+        "S7"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-24",
+      "hook": "赤穗城的三之丸裡，兩排石像夾著一條松樹參道。",
+      "cover": "https://shrine-img.pages.dev/img/162-ako-oishi-jinja-01.webp",
+      "photos": 13,
+      "related": [
+        "159-kamo-jinja-murotsu",
+        "163-itatehyozu-jinja",
+        "160-achi-jinja"
+      ],
+      "url": "shrine/162-ako-oishi-jinja.html",
+      "markdown": "shrine/162-ako-oishi-jinja.md"
+    },
+    {
+      "short": "https://os.housearch.net/s/4f",
+      "no": "161",
+      "slug": "161-nakayama-jinja",
+      "title": "中山神社",
+      "title_ja": "中山神社",
+      "kana": "なかやまじんじゃ",
+      "type": "神社",
+      "prefecture": "岡山縣",
+      "city": "津山市一宮",
+      "lat": "35.1000867",
+      "lng": "133.994775",
+      "enshrined": "鏡作神；相殿 天糠戶神・石凝姥神",
+      "rank": "美作國一宮・延喜式名神大社・舊國幣中社",
+      "trip": "T12",
+      "series": [
+        "S8"
+      ],
+      "visited": "2026-12",
+      "published": "2026-12-24",
+      "hook": "津山市街北方約五公里，一宮這個地名還留在郵便局、小學與公車站的牌子上。",
+      "cover": "https://shrine-img.pages.dev/img/161-nakayama-jinja-01.webp",
+      "photos": 11,
+      "related": [
+        "157-iwa-jinja",
+        "86-kibitsu-jinja",
+        "160-achi-jinja"
+      ],
+      "url": "shrine/161-nakayama-jinja.html",
+      "markdown": "shrine/161-nakayama-jinja.md"
+    },
     {
       "short": "https://os.housearch.net/s/4e",
       "no": "160",

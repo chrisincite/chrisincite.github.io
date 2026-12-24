@@ -32,10 +32,13 @@
 
 ## 神社寺廟散策地圖
 
-走過的日本神社寺廟，一座一篇（規劃 160 座，已發佈 158 篇）。不是旅遊攻略：每篇由信仰背景、空間分析、實際走法三者共同撐起，事實只採日文一次資料。
+走過的日本神社寺廟，一座一篇（規劃 163 座，已發佈 161 篇）。不是旅遊攻略：每篇由信仰背景、空間分析、實際走法三者共同撐起，事實只採日文一次資料。
 
 每篇的區塊錨點固定：`#lead`（導言）、`#origin`（創祀與祭神之認定）、`#geography`（立地）、`#architecture`（參道形制與空間效果）、`#community`（與地方的關係）、`#festival`（祭儀與授与品）、`#walk`（晨間散策路線）。其中 `#origin` 與 `#community` 的**標題每篇量身**，錨點不變。
 
+- [射楯兵主神社](https://chrisincite.github.io/shrine/163-itatehyozu-jinja.md)：姬路城東南邊，國道與商店街之間，立著一座三層高的朱漆樓門（ろうもん，二層以上的大門）。（兵庫縣・姬路市總社本町）
+- [赤穗大石神社](https://chrisincite.github.io/shrine/162-ako-oishi-jinja.md)：赤穗城的三之丸裡，兩排石像夾著一條松樹參道。（兵庫縣・赤穗市上假屋）
+- [中山神社](https://chrisincite.github.io/shrine/161-nakayama-jinja.md)：津山市街北方約五公里，一宮這個地名還留在郵便局、小學與公車站的牌子上。（岡山縣・津山市一宮）
 - [阿智神社](https://chrisincite.github.io/shrine/160-achi-jinja.md)：倉敷美觀地區的白壁與瓦頂之間，北邊突起一座小山，叫鶴形山。（岡山縣・倉敷市本町）
 - [賀茂神社〈室津〉](https://chrisincite.github.io/shrine/159-kamo-jinja-murotsu.md)：室津是播磨灘邊一個三面環山的小港，港灣像一隻手掌往內收。（兵庫縣・たつの市御津町室津）
 - [出石神社](https://chrisincite.github.io/shrine/158-izushi-jinja.md)：出石城下町往北兩公里多，田地與聚落之間一片林子，是但馬國一宮出石神社。（兵庫縣・豐岡市出石町宮內）
@@ -405,7 +408,7 @@
 - [筆記索引 JSON](https://chrisincite.github.io/notes/index.json)：機器可讀的完整清單
 - [超入門索引 JSON](https://chrisincite.github.io/guide/index.json)：教學文清單與章節
 - [散策索引 JSON](https://chrisincite.github.io/shrine/index.json)：已發佈的篇章與座標
-- [全 160 座名錄 JSON](https://chrisincite.github.io/shrine/registry.json)：含未發佈的規劃清單
+- [全 163 座名錄 JSON](https://chrisincite.github.io/shrine/registry.json)：含未發佈的規劃清單
 - [見學索引 JSON](https://chrisincite.github.io/kengaku/index.json)：已發佈的篇章與座標
 - [全 152 座名錄 JSON](https://chrisincite.github.io/kengaku/registry.json)：含未發佈的規劃清單
 - [溫泉索引 JSON](https://chrisincite.github.io/onsen/index.json)：已發佈的篇章與座標

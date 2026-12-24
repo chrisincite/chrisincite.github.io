@@ -1,6 +1,6 @@
 {
   "note": "全部座數的名稱／所在地索引，由私有 repo 的 地點清單.csv 產出（scripts/make_registry.py）。build.py 讀它解析 [[ ]] 互連（連到還沒寫的篇時顯示名字但不給連結），日後的全國分佈圖也用它。A1／A2 兩座資料館翻拍屬附錄、不寫成文章，不列入。座標逐篇撰稿時補齊；lat/lng 是查日文一次資料得到的官方所在地，不是照片 EXIF 的拍攝點。",
-  "count": 160,
+  "count": 163,
   "places": [
     {
       "no": "01",
@@ -2381,6 +2381,51 @@
       "visited": "2026-12",
       "lat": 34.59748,
       "lng": 133.77348
+    },
+    {
+      "no": "161",
+      "slug": "161-nakayama-jinja",
+      "title": "中山神社",
+      "type": "神社",
+      "prefecture": "岡山縣",
+      "city": "津山市一宮",
+      "trip": "T12",
+      "series": [
+        "S8"
+      ],
+      "visited": "2026-12",
+      "lat": 35.1000867,
+      "lng": 133.994775
+    },
+    {
+      "no": "162",
+      "slug": "162-ako-oishi-jinja",
+      "title": "赤穗大石神社",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "赤穗市上假屋",
+      "trip": "T12",
+      "series": [
+        "S7"
+      ],
+      "visited": "2026-12",
+      "lat": 34.7493977,
+      "lng": 134.3886555
+    },
+    {
+      "no": "163",
+      "slug": "163-itatehyozu-jinja",
+      "title": "射楯兵主神社",
+      "type": "神社",
+      "prefecture": "兵庫縣",
+      "city": "姬路市總社本町",
+      "trip": "T12",
+      "series": [
+        "S7"
+      ],
+      "visited": "2026-12",
+      "lat": 34.8337671,
+      "lng": 134.6969291
     }
   ]
 }
